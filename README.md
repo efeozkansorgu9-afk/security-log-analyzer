@@ -1,5 +1,7 @@
 # Security Log Analyzer & Anomaly Detector
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://efeozkansorgu9-afk-security-log-analyzer-app-ty0fxq.streamlit.app/)
+
 > **Rule-based and statistical anomaly detection for authentication logs**
 > Built with Python, Pandas, and Streamlit
 
